@@ -1,139 +1,139 @@
 {
-  "generated_at": "Tuesday 01 December 2026 – 05:40",
+  "generated_at": "Wednesday 02 December 2026 – 06:46",
   "session": "apertura",
-  "commentary": "**Analisi mattutina 01/12/2026**\n\nOggi i mercati sono in festa, soprattutto i titoli tecnologici che salgono come razzi: immagina che se ieri avevi 100 euro in tech, oggi ne hai quasi 104. Il problema è che da inizio mese tutto è calato, specialmente le criptovalute come Bitcoin che ha perso quasi un quarto del valore—come se il portafoglio si fosse forato lentamente. L'energia continua a soffrire con il petrolio down del 20% mensile, ma almeno il rimbalzo di oggi suggerisce che gli investitori stanno riprendendo fiducia dopo le perdite recenti.",
+  "commentary": "**Analisi mercati - 02/12/2026**\n\nOggi i mercati hanno una buona energia: le azioni salgono perché gli investitori sono più ottimisti, specialmente su tecnologia ed energia. Però c'è un'ombra: i bond americani si stanno rincalzando i prezzi (i tassi salgono), il che significa che chi presta soldi al governo USA vuole più guadagno, come se diventasse più rischioso. È come quando i tuoi amici chiedono più \"interesse\" per prestarti i soldi se non sei sicuro di ripagarli.",
   "assets": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
       "category": "equity",
       "emoji": "🇺🇸",
-      "current": 7344.73,
+      "current": 7404.2,
       "currency": "USD",
-      "day_pct": 0.65,
-      "week_pct": 6.29,
-      "month_pct": -2.61
+      "day_pct": 0.81,
+      "week_pct": 2.31,
+      "month_pct": -1.82
     },
     {
       "symbol": "IWDA.AS",
       "name": "MSCI World",
       "category": "equity",
       "emoji": "🌍",
-      "current": 128.65,
+      "current": 129.99,
       "currency": "EUR",
-      "day_pct": 2.25,
-      "week_pct": 4.84,
-      "month_pct": -0.81
+      "day_pct": 2.17,
+      "week_pct": 2.55,
+      "month_pct": 0.03
     },
     {
       "symbol": "EIMI.MI",
       "name": "EIMI MI",
       "category": "equity",
       "emoji": "🌏",
-      "current": 45.0,
+      "current": 45.705,
       "currency": "EUR",
-      "day_pct": 6.16,
-      "week_pct": 9.86,
-      "month_pct": 0.32
+      "day_pct": 4.79,
+      "week_pct": 4.41,
+      "month_pct": 0.64
     },
     {
       "symbol": "XDWT.DE",
       "name": "XDWT Tech",
       "category": "equity",
       "emoji": "💻",
-      "current": 116.76,
+      "current": 118.3,
       "currency": "EUR",
-      "day_pct": 3.71,
-      "week_pct": 6.77,
-      "month_pct": -7.29
+      "day_pct": 3.61,
+      "week_pct": 1.15,
+      "month_pct": -5.59
     },
     {
       "symbol": "ENRG.MI",
       "name": "ENGR energy stock 600",
       "category": "equity",
       "emoji": "⚡",
-      "current": 109.62,
+      "current": 112.2,
       "currency": "EUR",
-      "day_pct": 2.45,
-      "week_pct": 2.31,
-      "month_pct": -6.99
+      "day_pct": 3.56,
+      "week_pct": 4.12,
+      "month_pct": -3.23
     },
     {
       "symbol": "CL=F",
       "name": "Petrolio WTI",
       "category": "commodity",
       "emoji": "🛢️",
-      "current": 83.37,
+      "current": 86.68,
       "currency": "USD",
-      "day_pct": 1.18,
-      "week_pct": 3.99,
-      "month_pct": -19.93
+      "day_pct": 0.31,
+      "week_pct": 5.64,
+      "month_pct": -10.14
     },
     {
       "symbol": "GC=F",
       "name": "Oro",
       "category": "commodity",
       "emoji": "🥇",
-      "current": 3643.1,
+      "current": 3625.2,
       "currency": "USD",
-      "day_pct": -0.62,
-      "week_pct": -0.23,
-      "month_pct": -6.56
+      "day_pct": -0.07,
+      "week_pct": 1.78,
+      "month_pct": -8.68
     },
     {
       "symbol": "SI=F",
       "name": "Argento",
       "category": "commodity",
       "emoji": "🥈",
-      "current": 43.385,
+      "current": 43.275,
       "currency": "USD",
-      "day_pct": 1.09,
-      "week_pct": 0.55,
-      "month_pct": -11.63
+      "day_pct": 1.11,
+      "week_pct": 6.17,
+      "month_pct": -14.68
     },
     {
       "symbol": "BTC-USD",
       "name": "Bitcoin",
       "category": "crypto",
       "emoji": "₿",
-      "current": 60460.58,
+      "current": 60137.35,
       "currency": "USD",
-      "day_pct": 0.84,
-      "week_pct": 0.14,
-      "month_pct": -22.73
+      "day_pct": 1.01,
+      "week_pct": -0.59,
+      "month_pct": -21.57
     },
     {
       "symbol": "SOL-USD",
       "name": "Solana",
       "category": "crypto",
       "emoji": "◎",
-      "current": 73.72,
+      "current": 72.74,
       "currency": "USD",
-      "day_pct": 3.33,
-      "week_pct": 4.73,
-      "month_pct": -21.95
+      "day_pct": 0.37,
+      "week_pct": 2.55,
+      "month_pct": -20.79
     },
     {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
       "category": "forex",
       "emoji": "💶",
-      "current": 1.0898,
+      "current": 1.0865,
       "currency": "USD",
-      "day_pct": -0.32,
-      "week_pct": -0.09,
-      "month_pct": -2.32
+      "day_pct": -0.16,
+      "week_pct": -0.89,
+      "month_pct": -2.62
     },
     {
       "symbol": "^TNX",
       "name": "Bond US 10Y",
       "category": "bond",
       "emoji": "📊",
-      "current": 4.923,
+      "current": 5.054,
       "currency": "USD",
-      "day_pct": -0.26,
-      "week_pct": 0.22,
-      "month_pct": -0.12
+      "day_pct": 2.66,
+      "week_pct": 2.77,
+      "month_pct": 3.27
     }
   ]
 }
