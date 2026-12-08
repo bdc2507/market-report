@@ -14,11 +14,11 @@ from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 import urllib.request
 import urllib.parse
+from zoneinfo import ZoneInfo
 
 # ── TIMEZONE ───────────────────────────────────────────────────────────────────
-# CEST (ora legale) = UTC+2  |  CET (ora solare) = UTC+1
-# Cambia a 1 a fine ottobre quando torna l'ora solare
-TZ = datetime.timezone(datetime.timedelta(hours=2))
+# Ora italiana: legale/solare automatica
+TZ = ZoneInfo("Europe/Rome")
 
 def now_local():
     return datetime.datetime.now(TZ)
@@ -315,7 +315,7 @@ def load_config():
 def main():
     now = now_local()
     print("=" * 50)
-    print(f"  Market Report – {now.strftime('%d/%m/%Y %H:%M')} (CEST)")
+    print(f"  Market Report – {now.strftime('%d/%m/%Y %H:%M %Z')}")
     print("=" * 50)
 
     load_config()
