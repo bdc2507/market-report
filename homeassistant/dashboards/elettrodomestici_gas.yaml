@@ -1,0 +1,71 @@
+# Vista "Gas" per la dashboard Elettrodomestici (modalità YAML o editor raw).
+title: Gas
+path: gas
+cards:
+  - type: markdown
+    title: Contatore gas
+    content: >-
+      Lettura attuale: **{{ states('input_number.gas_lettura_contatore') }} m³**<br>
+      Ultima registrazione: {{ states('sensor.gas_ultima_registrazione') }} m³
+      ({{ state_attr('sensor.gas_ultima_registrazione','registrata_il') }},
+      origine {{ state_attr('sensor.gas_ultima_registrazione','origine') }})
+
+  # Visibile solo se c'è un alert aperto: stessa funzione della notifica sul telefono
+  - type: conditional
+    conditions:
+      - condition: state
+        entity: input_boolean.gas_alert_aperto
+        state: "on"
+    card:
+      type: entities
+      title: Consumo non rilevato - rispondi
+      entities:
+        - entity: input_text.gas_risposta_utente
+        - entity: input_boolean.gas_invia_a_claude
+        - type: button
+          name: Invia risposta
+          icon: mdi:send
+          action_name: INVIA
+          tap_action:
+            action: perform-action
+            perform_action: script.gas_invia_risposta_da_dashboard
+
+  - type: conditional
+    conditions:
+      - condition: state
+        entity: input_boolean.gas_proposta_pendente
+        state: "on"
+    card:
+      type: entities
+      title: Proposta in attesa di conferma
+      entities:
+        - entity: input_number.gas_lettura_proposta
+        - entity: input_text.gas_proposta_origine
+        - entity: input_text.gas_proposta_nota
+        - type: button
+          name: Conferma e scrivi sul contatore
+          icon: mdi:check-bold
+          action_name: CONFERMA
+          tap_action:
+            action: perform-action
+            perform_action: script.gas_conferma_proposta
+        - type: button
+          name: Rifiuta
+          icon: mdi:close-thick
+          action_name: RIFIUTA
+          tap_action:
+            action: perform-action
+            perform_action: script.gas_rifiuta_proposta
+
+  - type: logbook
+    title: Storico letture e log
+    hours_to_show: 720
+    entities:
+      - input_number.gas_lettura_contatore
+  - type: statistics-graph
+    title: Contatore (statistiche permanenti)
+    chart_type: line
+    stat_types: [state]
+    days_to_show: 365
+    entities:
+      - sensor.gas_contatore
