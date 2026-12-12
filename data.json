@@ -1,7 +1,7 @@
 {
-  "generated_at": "Saturday 12 December 2026 – 01:40",
+  "generated_at": "Saturday 12 December 2026 – 07:26",
   "session": "apertura",
-  "commentary": "**Analisi mattutina 12/12/2026**\n\nIl mercato oggi è come una montagna russa: mentre l'S&P 500 sale leggermente, tutto il resto sprofonda, specialmente il petrolio che crolla come un sasso. L'unica stella brillante è Anthropic che guadagna parecchio, mentre le criptovalute e i metalli preziosi perdono terreno da settimane. In sostanza, gli investitori sono confusi e spaventati: preferiscono le poche aziende tech che guadagnano, abbandonando petrolio e minerali.",
+  "commentary": "**Analisi Mattina 12/12/2026**\n\nImmagina la borsa come una festa: questa settimana molti ospiti se ne stanno andando preoccupati, quindi i prezzi scendono. Il petrolio crolla come un pallone sgonfio perché costa troppo poco, mentre Bitcoin rimbalza come una palla da tennis dopo essere caduto. La notizia più interessante è che Anthropic sta salendo fortissimo questo mese, quasi come fosse diventata famosa all'improvviso.",
   "assets": [
     {
       "symbol": "^GSPC",
@@ -52,11 +52,11 @@
       "name": "ENGR energy stock 600",
       "category": "equity",
       "emoji": "⚡",
-      "current": 107.14,
+      "current": 106.92,
       "currency": "EUR",
-      "day_pct": -4.66,
-      "week_pct": -5.89,
-      "month_pct": -5.02
+      "day_pct": -4.86,
+      "week_pct": -6.08,
+      "month_pct": -5.21
     },
     {
       "symbol": "ANT",
@@ -74,55 +74,55 @@
       "name": "Petrolio WTI",
       "category": "commodity",
       "emoji": "🛢️",
-      "current": 76.95,
+      "current": 77.2,
       "currency": "USD",
-      "day_pct": -6.06,
-      "week_pct": -7.46,
-      "month_pct": -11.07
+      "day_pct": -5.75,
+      "week_pct": -7.16,
+      "month_pct": -13.0
     },
     {
       "symbol": "GC=F",
       "name": "Oro",
       "category": "commodity",
       "emoji": "🥇",
-      "current": 3753.4,
+      "current": 3743.7,
       "currency": "USD",
-      "day_pct": 0.2,
-      "week_pct": -0.79,
-      "month_pct": -6.18
+      "day_pct": -0.06,
+      "week_pct": -1.05,
+      "month_pct": -3.64
     },
     {
       "symbol": "SI=F",
       "name": "Argento",
       "category": "commodity",
       "emoji": "🥈",
-      "current": 43.885,
+      "current": 43.682,
       "currency": "USD",
-      "day_pct": -0.04,
-      "week_pct": -3.94,
-      "month_pct": -15.41
+      "day_pct": -0.5,
+      "week_pct": -4.38,
+      "month_pct": -12.59
     },
     {
       "symbol": "BTC-USD",
       "name": "Bitcoin",
       "category": "crypto",
       "emoji": "₿",
-      "current": 47197.6,
+      "current": 47591.15,
       "currency": "USD",
-      "day_pct": 0.68,
-      "week_pct": 1.7,
-      "month_pct": -33.84
+      "day_pct": 1.52,
+      "week_pct": 2.55,
+      "month_pct": -33.29
     },
     {
       "symbol": "SOL-USD",
       "name": "Solana",
       "category": "crypto",
       "emoji": "◎",
-      "current": 57.39,
+      "current": 57.95,
       "currency": "USD",
-      "day_pct": -0.85,
-      "week_pct": -6.3,
-      "month_pct": -29.72
+      "day_pct": 0.12,
+      "week_pct": -5.39,
+      "month_pct": -29.04
     },
     {
       "symbol": "EURUSD=X",
