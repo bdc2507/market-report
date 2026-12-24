@@ -1,18 +1,18 @@
 {
-  "generated_at": "Thursday 24 December 2026 – 15:57",
+  "generated_at": "Thursday 24 December 2026 – 20:27",
   "session": "chiusura",
-  "commentary": "**Analisi pomeridiana 24/12/2026**\n\nOggi il mercato globale è in festa come prima di Natale: le azioni salgono perché gli investitori sono ottimisti. La stella più brillante è Anthropic, che guadagna quasi come se avesse trovato l'oro in questa settimana. Però il petrolio scende e il Bitcoin rimbalza dopo essere stato giù tutto il mese, insomma un mix di speranza e prudenza nel portafoglio mondiale.",
+  "commentary": "# Analisi Mercati - 24/12/2026\n\nOggi i mercati stanno festeggiando: le aziende tecnologiche come Anthropic volano (+89% nel mese!), mentre il petrolio scende perché serve meno energia. È come quando prima di Natale tutti comprano regali tech e meno benzina. L'unica sorpresa è Bitcoin che crolla: il denaro digitale sta perdendo appeal mentre gli investitori preferiscono le aziende vere che producono cose concrete.",
   "assets": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
       "category": "equity",
       "emoji": "🇺🇸",
-      "current": 7420.76,
+      "current": 7430.93,
       "currency": "USD",
-      "day_pct": 0.57,
-      "week_pct": 3.11,
-      "month_pct": 3.05
+      "day_pct": 0.71,
+      "week_pct": 3.26,
+      "month_pct": 3.45
     },
     {
       "symbol": "IWDA.AS",
@@ -63,66 +63,66 @@
       "name": "Anthropic",
       "category": "equity",
       "emoji": "🤖",
-      "current": 157.68,
+      "current": 157.05,
       "currency": "USD",
-      "day_pct": 3.12,
-      "week_pct": 14.68,
-      "month_pct": 92.5
+      "day_pct": 2.71,
+      "week_pct": 14.22,
+      "month_pct": 89.7
     },
     {
       "symbol": "CL=F",
       "name": "Petrolio WTI",
       "category": "commodity",
       "emoji": "🛢️",
-      "current": 80.65,
+      "current": 80.93,
       "currency": "USD",
-      "day_pct": -0.79,
-      "week_pct": -1.06,
-      "month_pct": -1.71
+      "day_pct": -0.44,
+      "week_pct": -0.71,
+      "month_pct": -3.29
     },
     {
       "symbol": "GC=F",
       "name": "Oro",
       "category": "commodity",
       "emoji": "🥇",
-      "current": 3647.4,
+      "current": 3646.7,
       "currency": "USD",
-      "day_pct": 0.8,
-      "week_pct": -2.33,
-      "month_pct": 2.4
+      "day_pct": 0.78,
+      "week_pct": -2.35,
+      "month_pct": 3.14
     },
     {
       "symbol": "SI=F",
       "name": "Argento",
       "category": "commodity",
       "emoji": "🥈",
-      "current": 42.665,
+      "current": 42.753,
       "currency": "USD",
-      "day_pct": 2.9,
-      "week_pct": -1.52,
-      "month_pct": 4.67
+      "day_pct": 3.12,
+      "week_pct": -1.31,
+      "month_pct": 6.74
     },
     {
       "symbol": "BTC-USD",
       "name": "Bitcoin",
       "category": "crypto",
       "emoji": "₿",
-      "current": 49027.64,
+      "current": 48438.73,
       "currency": "USD",
-      "day_pct": 4.32,
-      "week_pct": 4.21,
-      "month_pct": -17.94
+      "day_pct": 3.06,
+      "week_pct": 2.96,
+      "month_pct": -18.93
     },
     {
       "symbol": "SOL-USD",
       "name": "Solana",
       "category": "crypto",
       "emoji": "◎",
-      "current": 61.06,
+      "current": 59.93,
       "currency": "USD",
-      "day_pct": 3.24,
-      "week_pct": 1.29,
-      "month_pct": -12.32
+      "day_pct": 1.33,
+      "week_pct": -0.58,
+      "month_pct": -13.94
     },
     {
       "symbol": "EURUSD=X",
@@ -140,11 +140,11 @@
       "name": "Bond US 10Y",
       "category": "bond",
       "emoji": "📊",
-      "current": 5.028,
+      "current": 5.03,
       "currency": "USD",
-      "day_pct": 0.0,
-      "week_pct": 1.15,
-      "month_pct": 2.24
+      "day_pct": 0.04,
+      "week_pct": 1.19,
+      "month_pct": 2.57
     }
   ]
 }
