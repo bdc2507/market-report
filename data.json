@@ -1,7 +1,7 @@
 {
-  "generated_at": "Friday 25 December 2026 – 15:57",
+  "generated_at": "Friday 25 December 2026 – 20:14",
   "session": "chiusura",
-  "commentary": "# Analisi Mercati - 25/12/2026\n\nImmagina il mercato azionario come una montagna russa: sta salendo bene questa settimana, specialmente Anthropic che vola come un razzo (+89% al mese). Il petrolio scende perché ce n'è molta offerta, mentre i metalli preziosi come l'oro e l'argento rimbalzano. Bitcoin ondeggia incerto, ma nel complesso gli investitori rimangono ottimisti e continuano a comprare azioni.",
+  "commentary": "# Analisi Mercato 25/12/2026\n\nImmagina il mercato come un'altalena: le azioni stanno salendo bene questa settimana, soprattutto l'azienda Anthropic che è schizzata su come un razzo (+89% al mese). Il petrolio però cala, mentre l'oro e l'argento brillano. È un buon momento perché gli investitori sono ottimisti sulle nuove tecnologie.",
   "assets": [
     {
       "symbol": "^GSPC",
@@ -107,22 +107,22 @@
       "name": "Bitcoin",
       "category": "crypto",
       "emoji": "₿",
-      "current": 49434.73,
+      "current": 49366.83,
       "currency": "USD",
-      "day_pct": 0.5,
-      "week_pct": 6.53,
-      "month_pct": -18.12
+      "day_pct": 0.36,
+      "week_pct": 6.38,
+      "month_pct": -18.24
     },
     {
       "symbol": "SOL-USD",
       "name": "Solana",
       "category": "crypto",
       "emoji": "◎",
-      "current": 61.08,
+      "current": 60.86,
       "currency": "USD",
-      "day_pct": -0.29,
-      "week_pct": 2.75,
-      "month_pct": -13.23
+      "day_pct": -0.65,
+      "week_pct": 2.38,
+      "month_pct": -13.54
     },
     {
       "symbol": "EURUSD=X",
