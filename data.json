@@ -1,18 +1,18 @@
 {
-  "generated_at": "Thursday 31 December 2026 – 21:27",
+  "generated_at": "Friday 01 January 2027 – 16:56",
   "session": "chiusura",
-  "commentary": "# Analisi mercati - 31/12/2026\n\nOggi il mercato americano è in calo e gli investitori hanno paura, quindi corrono ai ripari vendendo azioni rischiose come Bitcoin e criptovalute che crollano. Però il petrolio e i metalli preziosi salgono perché in momenti di incertezza la gente li considera più sicuri, come chi mette i soldi sotto il materasso. Il trend più importante è la ricerca di sicurezza: gli investitori abbandonano le scommesse rischiose per proteggere i loro soldi.",
+  "commentary": "**Analisi Mercato 01/01/2027**\n\nIl mercato americano sta perdendo colpi oggi, come una squadra in calo di forma, mentre in Europa le cose vanno un po' meglio. La vera sorpresa è che le materie prime come petrolio e argento stanno salendo alle stelle, il che suggerisce che il mondo si aspetta più inflazione e meno soldi in tasca nei prossimi mesi. Insomma, è un giorno di incertezza dove gli investitori preferiscono i beni tangibili piuttosto che i titoli azionari.",
   "assets": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
       "category": "equity",
       "emoji": "🇺🇸",
-      "current": 7262.22,
+      "current": 7265.61,
       "currency": "USD",
-      "day_pct": -0.94,
-      "week_pct": -1.58,
-      "month_pct": -1.12
+      "day_pct": -0.9,
+      "week_pct": -1.53,
+      "month_pct": -1.87
     },
     {
       "symbol": "IWDA.AS",
@@ -63,77 +63,77 @@
       "name": "Anthropic",
       "category": "equity",
       "emoji": "🤖",
-      "current": 143.635,
+      "current": 144.7,
       "currency": "USD",
-      "day_pct": -6.35,
-      "week_pct": -6.07,
-      "month_pct": 34.93
+      "day_pct": -5.65,
+      "week_pct": -5.37,
+      "month_pct": 30.64
     },
     {
       "symbol": "CL=F",
       "name": "Petrolio WTI",
       "category": "commodity",
       "emoji": "🛢️",
-      "current": 80.7,
+      "current": 80.64,
       "currency": "USD",
-      "day_pct": 5.68,
-      "week_pct": -0.73,
-      "month_pct": -2.06
+      "day_pct": 5.61,
+      "week_pct": -0.8,
+      "month_pct": -6.68
     },
     {
       "symbol": "GC=F",
       "name": "Oro",
       "category": "commodity",
       "emoji": "🥇",
-      "current": 3587.8,
+      "current": 3588.9,
       "currency": "USD",
-      "day_pct": 1.53,
-      "week_pct": -0.85,
-      "month_pct": -2.13
+      "day_pct": 1.56,
+      "week_pct": -0.82,
+      "month_pct": -1.07
     },
     {
       "symbol": "SI=F",
       "name": "Argento",
       "category": "commodity",
       "emoji": "🥈",
-      "current": 42.665,
+      "current": 42.54,
       "currency": "USD",
-      "day_pct": 5.94,
-      "week_pct": 2.9,
-      "month_pct": -0.59
+      "day_pct": 5.63,
+      "week_pct": 2.6,
+      "month_pct": -0.6
     },
     {
       "symbol": "BTC-USD",
       "name": "Bitcoin",
       "category": "crypto",
       "emoji": "₿",
-      "current": 49225.11,
+      "current": 49017.77,
       "currency": "USD",
-      "day_pct": -1.43,
-      "week_pct": -0.15,
-      "month_pct": -17.32
+      "day_pct": -0.62,
+      "week_pct": -0.45,
+      "month_pct": -17.79
     },
     {
       "symbol": "SOL-USD",
       "name": "Solana",
       "category": "crypto",
       "emoji": "◎",
-      "current": 59.33,
+      "current": 60.44,
       "currency": "USD",
-      "day_pct": -1.72,
-      "week_pct": -1.0,
-      "month_pct": -18.13
+      "day_pct": 1.14,
+      "week_pct": 1.16,
+      "month_pct": -16.53
     },
     {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
       "category": "forex",
       "emoji": "💶",
-      "current": 1.0543,
+      "current": 1.0552,
       "currency": "USD",
-      "day_pct": -0.81,
-      "week_pct": -1.49,
-      "month_pct": -3.57
+      "day_pct": -0.43,
+      "week_pct": -1.15,
+      "month_pct": -3.04
     },
     {
       "symbol": "^TNX",
