@@ -1,7 +1,7 @@
 {
-  "generated_at": "Friday 01 January 2027 – 16:56",
+  "generated_at": "Friday 01 January 2027 – 21:44",
   "session": "chiusura",
-  "commentary": "**Analisi Mercato 01/01/2027**\n\nIl mercato americano sta perdendo colpi oggi, come una squadra in calo di forma, mentre in Europa le cose vanno un po' meglio. La vera sorpresa è che le materie prime come petrolio e argento stanno salendo alle stelle, il che suggerisce che il mondo si aspetta più inflazione e meno soldi in tasca nei prossimi mesi. Insomma, è un giorno di incertezza dove gli investitori preferiscono i beni tangibili piuttosto che i titoli azionari.",
+  "commentary": "# Analisi Mercati 01/01/2027\n\nIl mercato americano sta perdendo colpi oggi, come una squadra di calcio che non riesce a segnare, mentre l'energia vola alta con il petrolio che balza del 5,6% e i metalli preziosi brillano. La vera sorpresa negativa è Anthropic che crolla del 5,6% in una sola giornata, tradendo il suo grande successo del mese, mentre Bitcoin continua la sua discesa scivolosa verso il basso da settimane.",
   "assets": [
     {
       "symbol": "^GSPC",
@@ -107,22 +107,22 @@
       "name": "Bitcoin",
       "category": "crypto",
       "emoji": "₿",
-      "current": 49017.77,
+      "current": 48854.86,
       "currency": "USD",
-      "day_pct": -0.62,
-      "week_pct": -0.45,
-      "month_pct": -17.79
+      "day_pct": -0.95,
+      "week_pct": -0.78,
+      "month_pct": -18.06
     },
     {
       "symbol": "SOL-USD",
       "name": "Solana",
       "category": "crypto",
       "emoji": "◎",
-      "current": 60.44,
+      "current": 60.43,
       "currency": "USD",
-      "day_pct": 1.14,
-      "week_pct": 1.16,
-      "month_pct": -16.53
+      "day_pct": 1.12,
+      "week_pct": 1.14,
+      "month_pct": -16.55
     },
     {
       "symbol": "EURUSD=X",
